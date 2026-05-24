@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clau Aon | Coach de marketing para emprendedoras</title>
+  <meta name="description" content="Landing tipo Linktree profesional de Clau Aon, coach de marketing para emprendedoras." />
+
+  <style>
+    :root {
+      --crema: #fff7f1;
+      --beige: #f6e4d7;
+      --rosa: #e9869e;
+      --rosa-suave: #f7c3cf;
+      --terracota: #b8644c;
+      --chocolate: #4a2b24;
+      --carbon: #241d1b;
+      --blanco: #ffffff;
+      --sombra: 0 18px 45px rgba(74, 43, 36, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, var(--crema), var(--beige));
+      color: var(--carbon);
+      line-height: 1.5;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 24px 18px 40px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 18px 0 24px;
+    }
+
+    .hero-image-wrap {
+      width: 230px;
+      height: 230px;
+      margin: 0 auto 20px;
+      border-radius: 42px;
+      padding: 7px;
+      background: linear-gradient(135deg, var(--rosa), var(--terracota));
+      box-shadow: var(--sombra);
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 36px;
+      display: block;
+      background: var(--rosa-suave);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(184, 100, 76, 0.2);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.9rem;
+      color: var(--chocolate);
+      margin-bottom: 14px;
+      box-shadow: 0 8px 24px rgba(74, 43, 36, 0.08);
+    }
+
+    h1 {
+      font-size: 2.35rem;
+      line-height: 1.05;
+      letter-spacing: -1px;
+      color: var(--chocolate);
+      margin-bottom: 12px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.03rem;
+      max-width: 430px;
+      margin: 0 auto 18px;
+      color: #5f433c;
+    }
+
+    .button-list {
+      display: grid;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 56px;
+      padding: 14px 18px;
+      border-radius: 18px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--chocolate);
+      color: var(--blanco);
+      box-shadow: 0 14px 30px rgba(74, 43, 36, 0.24);
+    }
+
+    .btn-secondary {
+      background: var(--blanco);
+      color: var(--chocolate);
+      border: 1px solid rgba(74, 43, 36, 0.12);
+      box-shadow: 0 10px 22px rgba(74, 43, 36, 0.08);
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(184, 100, 76, 0.16);
+      border-radius: 28px;
+      padding: 24px;
+      margin: 18px 0;
+      box-shadow: 0 12px 30px rgba(74, 43, 36, 0.09);
+      backdrop-filter: blur(8px);
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      color: var(--chocolate);
+      margin-bottom: 10px;
+      letter-spacing: -0.3px;
+    }
+
+    .text {
+      color: #60443d;
+      font-size: 0.98rem;
+    }
+
+    .project-card {
+      padding: 22px;
+      border-radius: 24px;
+      background: linear-gradient(145deg, #ffffff, #fff0ea);
+      border: 1px solid rgba(184, 100, 76, 0.14);
+      margin-top: 14px;
+    }
+
+    .project-card h3 {
+      font-size: 1.25rem;
+      color: var(--chocolate);
+      margin-bottom: 4px;
+    }
+
+    .project-card .tagline {
+      color: var(--terracota);
+      font-weight: 700;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .service-item {
+      background: #fffaf7;
+      border: 1px solid rgba(74, 43, 36, 0.08);
+      border-radius: 16px;
+      padding: 12px 14px;
+      font-size: 0.95rem;
+      color: #573a33;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 26px 10px 0;
+      color: #745750;
+      font-size: 0.9rem;
+    }
+
+    @media (min-width: 700px) {
+      .page {
+        max-width: 620px;
+        padding-top: 34px;
+      }
+
+      .hero-image-wrap {
+        width: 260px;
+        height: 260px;
+      }
+
+      h1 {
+        font-size: 2.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero" id="inicio">
+      <div class="hero-image-wrap">
+        <!-- Cambiar el nombre del archivo por el nombre real de tu imagen dentro de la carpeta del proyecto -->
+        <img class="hero-image" src="clau-instagram.png" alt="Clau Aon sentada sobre un ícono de Instagram" />
+      </div>
+
+      <div class="eyebrow">Instagram · @clau_aon</div>
+
+      <h1>Clau Aon</h1>
+
+      <p class="hero-subtitle">
+        Coach de marketing para emprendedoras que están empezando o sienten que no saben por dónde empezar.
+      </p>
+
+      <div class="button-list">
+        <a class="btn btn-primary" href="https://wa.me/5492291504103" target="_blank">Hablar conmigo por WhatsApp</a>
+        <a class="btn btn-secondary" href="#proyectos">Ver mis proyectos</a>
+      </div>
+    </section>
+
+    <section class="card" id="quien-soy">
+      <h2 class="section-title">Quién soy y qué hago</h2>
+      <p class="text">
+        Soy Clau Aon, coach de marketing, creadora de contenido, fotógrafa profesional, licenciada en marketing y fundadora de proyectos pensados para acompañar a mujeres emprendedoras.
+      </p>
+      <br />
+      <p class="text">
+        Ayudo a ordenar ideas, comunicación y presencia online para que un emprendimiento deje de ser un bollo de cables emocionales y empiece a convertirse en un proyecto más claro, visible y estratégico.
+      </p>
+    </section>
+
+    <section class="card" id="proyectos">
+      <h2 class="section-title">Creadora de proyectos para emprendedoras con alma, estrategia y estructura</h2>
+      <p class="text">
+        Desde mis proyectos acompaño a mujeres emprendedoras a formarse, ordenar su negocio, mejorar su presencia digital y construir herramientas simples para crecer online.
+      </p>
+
+      <article class="project-card">
+        <h3>Somos Alihadas</h3>
+        <p class="tagline">Escuela de coaching, terapias holísticas y formación para emprendedoras.</p>
+        <p class="text">
+          Un espacio de formación para mujeres que quieren desarrollar habilidades personales, profesionales y comerciales desde una mirada humana, profesional e integral.
+        </p>
+        <div class="button-list">
+          <a class="btn btn-secondary" href="#">Conocer Somos Alihadas</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <h3>Alihadas Lab</h3>
+        <p class="tagline">Consultora de soluciones digitales para emprendedoras.</p>
+        <p class="text">
+          Creamos páginas, landing pages, tiendas online, estructura digital, contenido estratégico y soluciones simples para que una marca emprendedora pueda comunicar, mostrar sus servicios y vender con más orden.
+        </p>
+        <div class="button-list">
+          <a class="btn btn-secondary" href="#">Quiero mi Tienda Nube</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="card" id="servicios">
+      <h2 class="section-title">¿En qué puedo ayudarte?</h2>
+      <div class="services">
+        <div class="service-item">Coaching de marketing para emprendedoras que recién empiezan.</div>
+        <div class="service-item">Orden de idea, propuesta y comunicación.</div>
+        <div class="service-item">Landing pages y páginas web simples.</div>
+        <div class="service-item">Tiendas online.</div>
+        <div class="service-item">Estructura de presencia online.</div>
+        <div class="service-item">Estrategia de contenido.</div>
+        <div class="service-item">Placas para historias y carruseles.</div>
+        <div class="service-item">Fotografías profesionales y videos estilo B-roll.</div>
+      </div>
+    </section>
+
+    <section class="card" id="talleres">
+      <h2 class="section-title">Próximamente: talleres de marketing e inteligencia artificial</h2>
+      <p class="text">
+        Estoy preparando talleres simples y prácticos para emprendedoras y community managers que quieran aprender a usar inteligencia artificial para crear contenido, ordenar ideas y trabajar con más estrategia.
+      </p>
+      <div class="button-list">
+        <a class="btn btn-primary" href="https://wa.me/5492291504103" target="_blank">Quiero enterarme cuando abran</a>
+      </div>
+    </section>
+
+    <section class="button-list" aria-label="Enlaces principales">
+      <a class="btn btn-primary" href="https://wa.me/5492291504103" target="_blank">Quiero ordenar mi emprendimiento</a>
+      <a class="btn btn-secondary" href="#">Quiero una landing page</a>
+      <a class="btn btn-secondary" href="https://instagram.com/clau_aon" target="_blank">Ver Instagram</a>
+    </section>
+
+    <footer class="footer">
+      <p>Clau Aon · Marketing, contenido y estructura digital para emprendedoras reales.</p>
+    </footer>
+  </main>
+</body>
+</html>
